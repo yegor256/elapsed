@@ -12,7 +12,7 @@ GEM
       logger
     ast (2.4.3)
     builder (3.3.0)
-    drb (2.3.0)
+    drb (2.3.1)
     ellipsized (0.3.0)
     erb (6.1.0)
     json (3.3.2)
